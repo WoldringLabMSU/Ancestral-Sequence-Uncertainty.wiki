@@ -11,4 +11,4 @@ Now that we have a final version of the sequences representing the family we wis
 * `GFP_Final.fasta.state`
 * `GFP_Final.fasta.treefile`
 
-Seven of these are the same as a simple tree-building run, but of interest to us is `GFP_Final.fasta.state` which contains the posterior probabilities of all amino acids at all positions for all ancestral nodes. It's a massive text file but is full of useful information.
+Seven of these are the same as a simple tree-building run, but two are of interest to us. First is `GFP_Final.fasta.state` which contains the posterior probabilities of all amino acids at all positions for all ancestral nodes. It's a massive text file but is full of useful information. The second is `GFP_Final.fasta.contree` which displays the numbering scheme for the internal nodes such that a particular ancestor can be found in the `.state` file.
