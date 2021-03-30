@@ -1,1 +1,2 @@
-Welcome to the Ancestral-Sequence-Uncertainty wiki!
+Welcome to the Ancestral Sequence Uncertainty wiki!
+This wiki walks through the process of library design using ancestral sequence uncertainty and references the provided files at each step. The example followed here is the ASR library design workflow applied to GFP from _aequorea victoria_. There is no description of the workflow here, only the files provided.
