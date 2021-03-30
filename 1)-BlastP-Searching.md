@@ -4,7 +4,7 @@ https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch&LI
 This is what the search query submission page will look like:
 ![](https://github.com/WoldringLabMSU/Ancestral-Sequence-Uncertainty/blob/0a13b7c32043a1ba1adfde8e31f1e85df30eef9e/BlastP%20Search%20Input.png)
 
-It is recommended that under the category "Choose Search Set", cloning vectors, synthetic constructs, and other non-natural sequences be excluded, as they can introduce bias. Note that the box indicating "exclude" must be checked for each source that you wish to exclude, otherwise results will instead be limited to that source. Under the "Additional Parameters", section the "Max target sequences" should be increased to 1,000 or more, depending on the organism. Additionally, the "Expect threshold" is the name for the "e-value" parameter.
+Notice that under the category "Choose Search Set" non-natural sequences can be excluded. Note that the box indicating "exclude" must be checked for each source that you wish to exclude, otherwise results will instead be limited to that source. Under the "Additional Parameters", section the "Max target sequences" should be increased to 1,000 or more, depending on the organism.
 
 This is what results from a BlastP search will look like:
 ![](https://github.com/WoldringLabMSU/Ancestral-Sequence-Uncertainty/blob/ee84d5ca80daf306dbfbdc6fa2804b575452e3fc/BlastP%20Results%20unfiltered.png)
