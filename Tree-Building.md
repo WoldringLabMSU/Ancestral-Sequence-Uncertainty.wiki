@@ -1,0 +1,1 @@
+After the sequences have been trimmed and cleaned, an initial tree can be built.
